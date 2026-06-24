@@ -1,0 +1,117 @@
+{
+  "hero": {
+    "fullName": "Tessa Ann Joseph",
+    "professionalTitles": [
+      "Computer Science & Engineering (AI) Student",
+      "Cybersecurity Enthusiast",
+      "Problem Solver"
+    ],
+    "elevatorPitch": "Motivated B.Tech student specializing in Artificial Intelligence with a deep interest in cybersecurity and emerging technologies. Combining strong problem-solving logic in Java, Python, and C with a foundational drive to build secure, intelligent systems.",
+    "primaryCTA": {
+      "text": "Explore My Projects",
+      "link": "#projects"
+    },
+    "secondaryCTA": {
+      "text": "Connect on LinkedIn",
+      "link": "https://www.linkedin.com/in/tessa-ann-joseph-"
+    }
+  },
+  "about": {
+    "narrative": "I am a Computer Science and Engineering student at Kerala Technical University, specializing in Artificial Intelligence. I have a solid foundation in problem-solving and logical thinking, alongside an eager drive to continuously learn in practical, real-world environments. My core interests lie at the intersection of AI capabilities and cybersecurity resilience.",
+    "interests": [
+      {
+        "title": "Artificial Intelligence",
+        "description": "Exploring neural networks, deep learning, and building data-driven systems.",
+        "icon": "cpu"
+      },
+      {
+        "title": "Cybersecurity Fundamentals",
+        "description": "Understanding system defense, vulnerability analysis, and security baselines.",
+        "icon": "shield"
+      },
+      {
+        "title": "Cryptography",
+        "description": "Studying encryption mechanisms, symmetric/asymmetric keys, and hashes.",
+        "icon": "key"
+      },
+      {
+        "title": "Network Security",
+        "description": "Learning secure protocols, firewalls, and network vulnerability patching.",
+        "icon": "network"
+      }
+    ]
+  },
+  "skills": {
+    "languages": [
+      { "name": "Java", "level": 85 },
+      { "name": "Python", "level": 80 },
+      { "name": "C", "level": 90 }
+    ],
+    "competencies": [
+      "Cybersecurity Fundamentals",
+      "Cryptography",
+      "Network Security Principles",
+      "Data Analysis",
+      "Operating Systems",
+      "Algorithms & Data Structures"
+    ],
+    "certifications": [
+      { "name": "Programming in C", "issuer": "Verified" },
+      { "name": "Python Programming", "issuer": "Verified" },
+      { "name": "Digital Edge (Nasscom)", "issuer": "Nasscom" },
+      { "name": "Digital Electronics", "issuer": "Academic" }
+    ]
+  },
+  "projects": [
+    {
+      "id": "amtdr",
+      "name": "Advanced Multi-Technology Dust Removal Device (AMTDR)",
+      "tagline": "An innovative hardware/software integration project focused on advanced multi-technology environmental clearing.",
+      "description": "AMTDR integrates hardware sensors with firmware control logic to automate particulate matter detection and extraction. Designed for industrial/specialized environments where dust accumulation impacts electrical components.",
+      "challenge": "High voltage noise and erratic analog signals from the GP2Y1010AU0F optical dust sensor caused rapid oscillation in the ventilation fans (PWM output flickering).",
+      "solution": "Implemented a moving average noise-reduction filter (50-sample window) in C/C++ firmware and established a software hysteresis threshold loop to stabilize fan speed transitions. Embedded a local web dashboard to monitor values.",
+      "techStack": ["C/C++", "ESP32 Microcontroller", "GP2Y1010AU0F Optical Dust Sensor", "PWM Fan Regulation", "WebSockets"],
+      "links": {
+        "github": "https://github.com/Tessa6858/AMTDR",
+        "demo": "#"
+      }
+    },
+    {
+      "id": "vaultify",
+      "name": "Vaultify",
+      "tagline": "A Smart file managing system.",
+      "description": "Vaultify is a local-first secure document library. It features full metadata/file encryption and integrates on-device NLP processing to automatically organize files into smart folders.",
+      "challenge": "Allowing users to search for local files based on auto-extracted tags without decrypting the database or exposing tags in plaintext on disk.",
+      "solution": "Developed a Blind Index search architecture using HMAC-SHA256. Tags are hashed with a key derived from the master password using PBKDF2. Searches are performed by hashing the query and matching indexes directly.",
+      "techStack": ["Python", "FastAPI", "AES-256-GCM Cryptography", "Blind Indexes (HMAC-SHA256)", "spaCy NLP", "SQLite"],
+      "links": {
+        "github": "https://github.com/Tessa6858/Vaultify",
+        "demo": "#"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "type": "education",
+      "title": "B.Tech in Computer Science and Engineering (AI)",
+      "subtitle": "Mar Baselios College of Engineering and Technology",
+      "location": "Thiruvananthapuram, India",
+      "timeline": "Expected May 2029",
+      "description": "Focusing on Artificial Intelligence algorithms, database systems, cybersecurity foundations, and digital electronics."
+    },
+    {
+      "type": "leadership",
+      "title": "Outreach Expert",
+      "subtitle": "Computer Society of India (CSI)",
+      "location": "Thiruvananthapuram, India",
+      "timeline": "January 2026 - Present",
+      "description": "Managing organization social media accounts to maximize student engagement and researching outreach strategies to expand the technical community's footprint."
+    }
+  ],
+  "contact": {
+    "email": "tessajoseph07@gmail.com",
+    "location": "Thiruvananthapuram, India",
+    "linkedin": "https://www.linkedin.com/in/tessa-ann-joseph-",
+    "github": "https://github.com/Tessa6858"
+  }
+}

@@ -1,0 +1,85 @@
+/* Color themes and variables */
+:root {
+  /* Fonts */
+  --font-display: 'Space Grotesk', 'Outfit', 'Inter', -apple-system, sans-serif;
+  --font-mono: 'Space Mono', 'Fira Code', 'Courier New', monospace;
+
+  /* Common transitions */
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Border radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-cyber: 4px;
+}
+
+/* Dark Mode (Default) */
+:root, [data-theme="dark"] {
+  --bg-primary: #050508;
+  --bg-secondary: #0f0f15;
+  --bg-tertiary: #161622;
+  --bg-glass: rgba(5, 5, 8, 0.75);
+  --bg-glass-hover: rgba(15, 15, 21, 0.85);
+
+  --text-primary: #fcf1f6;
+  --text-secondary: #d1c7cc;
+  --text-muted: #8a7f85;
+
+  --accent-primary: #ff2a85;     /* Cyber Punk Pink */
+  --accent-secondary: #ff75c3;   /* Bright Soft Pink */
+  --accent-tertiary: #b829ff;    /* Vibrant Purple */
+  
+  --accent-primary-rgb: 255, 42, 133;
+  --accent-secondary-rgb: 255, 117, 195;
+  --accent-tertiary-rgb: 184, 41, 255;
+
+  --border-color: rgba(255, 42, 133, 0.25);
+  --border-color-hover: rgba(255, 42, 133, 0.65);
+  --border-muted: rgba(255, 117, 195, 0.1);
+
+  --shadow-neon: 0 0 15px rgba(255, 42, 133, 0.25);
+  --shadow-neon-strong: 0 0 30px rgba(255, 42, 133, 0.45);
+  --shadow-neon-green: 0 0 15px rgba(255, 117, 195, 0.25);
+  
+  --terminal-header: #12121b;
+  --terminal-dot-red: #ef4444;
+  --terminal-dot-yellow: #f59e0b;
+  --terminal-dot-green: #10b981;
+}
+
+/* Light Mode Override */
+[data-theme="light"] {
+  --bg-primary: #f4f7fa;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #eef2f7;
+  --bg-glass: rgba(255, 255, 255, 0.75);
+  --bg-glass-hover: rgba(255, 255, 255, 0.9);
+
+  --text-primary: #0a1128;
+  --text-secondary: #3c4858;
+  --text-muted: #778899;
+
+  --accent-primary: #0066cc;     /* Royal Blue */
+  --accent-secondary: #00a2ff;   /* Sky Blue */
+  --accent-tertiary: #5856d6;    /* Indigo */
+
+  --accent-primary-rgb: 0, 102, 204;
+  --accent-secondary-rgb: 0, 162, 255;
+  --accent-tertiary-rgb: 88, 86, 214;
+
+  --border-color: rgba(0, 102, 204, 0.15);
+  --border-color-hover: rgba(0, 102, 204, 0.45);
+  --border-muted: rgba(0, 102, 204, 0.08);
+
+  --shadow-neon: 0 4px 20px rgba(0, 102, 204, 0.1);
+  --shadow-neon-strong: 0 8px 30px rgba(0, 102, 204, 0.18);
+  --shadow-neon-green: 0 4px 20px rgba(0, 162, 255, 0.1);
+
+  --terminal-header: #e2e8f0;
+  --terminal-dot-red: #f87171;
+  --terminal-dot-yellow: #fbbf24;
+  --terminal-dot-green: #34d399;
+}
